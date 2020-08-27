@@ -1,6 +1,6 @@
 # AmoClient
 
-[![Latest Version on Packagist][ico-version]][link-packagist]
+[![Latest Version on Packagist][ico-version]][https://packagist.org/packages/mttzzz/amoclient]
 
 
 Клиент для amoCRM. 
